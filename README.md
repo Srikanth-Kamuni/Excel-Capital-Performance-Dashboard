@@ -1,3 +1,7 @@
+## Dashboard Overview:
+<img width="1587" height="922" alt="Screenshot 2026-12-06 070326" src="https://github.com/user-attachments/assets/ac9d4d1d-00b8-4186-91bf-f79a027efe29" />
+
+
 # Excel capital and income dashboard
 
 An Excel dashboard project for exploring capital, income, expenses, asset allocation, audience activity, and productivity indicators. The supplied workbook contains seven dashboard views in both dark and light themes, supported by a monthly source table, PivotTables, and chart helper formulas.
